@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>神谕台 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop backdrop-a"></div>
+    <div class="backdrop backdrop-b"></div>
+    <div class="noise"></div>
+
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">OPENCLAW / LIFE TRACK / PERSISTENT NARRATIVE ENGINE</div>
+          <h1>神谕台</h1>
+          <p class="hero-subtitle">永久在线的现实说书人</p>
+          <p class="hero-summary">
+            神谕台不是回答一个问题，而是持续主持一个世界。它从一场没人愿意当 DM 的夜晚开始，
+            扩展到跨天运行的现实剧本，最终变成一个人现实主线的导演系统。
+          </p>
+        </div>
+
+        <div class="hero-side">
+          <div class="hero-actions">
+            <button id="run-demo" class="action primary">自动演示</button>
+            <button id="next-beat" class="action secondary">下一剧情</button>
+            <button id="reset-state" class="action ghost">重置状态</button>
+            <div class="status-pill" id="online-status">Gateway Online</div>
+          </div>
+
+          <section class="product-entry">
+            <div class="section-label">HOW OPENCLAW ENTERS</div>
+            <h3>先让 Gateway 常驻在线，再让说书人持续在场</h3>
+            <div class="entry-steps">
+              <article class="entry-step">
+                <span>01</span>
+                <div>
+                  <strong>部署网关</strong>
+                  <p>在宿舍电脑、家用主机或轻量服务器上长期运行 OpenClaw Gateway。</p>
+                </div>
+              </article>
+              <article class="entry-step">
+                <span>02</span>
+                <div>
+                  <strong>接入触达</strong>
+                  <p>连接微信群、Telegram、网页入口与本机屏幕，把远程消息变成可执行动作。</p>
+                </div>
+              </article>
+              <article class="entry-step">
+                <span>03</span>
+                <div>
+                  <strong>托管世界状态</strong>
+                  <p>让角色秘密、支线任务、现实线索与人生主线都持续写入同一层记忆。</p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </header>
+
+      <nav class="scene-nav" id="scene-nav"></nav>
+
+      <main class="workspace">
+        <section class="stage">
+          <div class="stage-header">
+            <div>
+              <div class="section-label">CURRENT MODE</div>
+              <h2 id="scene-title"></h2>
+              <p id="scene-copy"></p>
+            </div>
+            <div class="stage-meta">
+              <div class="meta-card">
+                <span>在线时长</span>
+                <strong id="uptime-text"></strong>
+              </div>
+              <div class="meta-card">
+                <span>当前章节</span>
+                <strong id="beat-text"></strong>
+              </div>
+            </div>
+          </div>
+
+          <section class="control-bar">
+            <div class="control-block">
+              <div class="section-label">SCENE ACTIONS</div>
+              <div id="scene-actions" class="scene-actions"></div>
+            </div>
+            <div class="control-block">
+              <div class="section-label">OPENCLAW PATH</div>
+              <div id="system-path" class="system-path"></div>
+            </div>
+          </section>
+
+          <section id="scene-stage" class="scene-stage"></section>
+
+          <section class="artifact-panel">
+            <div class="section-label">ARTIFACT OUTPUTS</div>
+            <div id="output-strip" class="output-strip"></div>
+          </section>
+
+          <section class="console-panel">
+            <div class="section-label">ORACLE LOG</div>
+            <div id="console-log" class="console-log"></div>
+          </section>
+        </section>
+
+        <aside class="sidebar">
+          <section class="oracle-panel">
+            <div class="section-label">OPENCLAW GATEWAY</div>
+            <div id="gateway-panel" class="gateway-panel"></div>
+          </section>
+
+          <section class="beat-panel">
+            <div class="section-label">STORY BEATS</div>
+            <ol id="beat-list" class="beat-list"></ol>
+          </section>
+
+          <section class="remote-panel">
+            <div class="section-label">REMOTE ACTIONS</div>
+            <div id="remote-feed" class="remote-feed"></div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
